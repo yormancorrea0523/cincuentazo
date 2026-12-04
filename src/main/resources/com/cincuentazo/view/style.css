@@ -1,0 +1,207 @@
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #2a0f5c;
+    -fx-background-image: url("images/fondo-morado.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+.title {
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f5f1e3;
+}
+
+.subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #e3d6f5;
+}
+
+.panel {
+    -fx-background-color: #f5f1e3;
+    -fx-background-radius: 12;
+    -fx-padding: 24;
+}
+
+.panel .label {
+    -fx-text-fill: #1c2b23;
+}
+
+.panel-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.primary-button {
+    -fx-background-color: #b8860b;
+    -fx-text-fill: white;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 10 28 10 28;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #d19b12;
+}
+
+.secondary-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #f5f1e3;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #f5f1e3;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: rgba(245, 241, 227, 0.15);
+}
+
+.error-label {
+    -fx-text-fill: #9b1c1c;
+    -fx-font-size: 13px;
+}
+
+.info-bar {
+    -fx-background-color: rgba(20, 6, 48, 0.75);
+    -fx-padding: 10 16 10 16;
+}
+
+.info-text {
+    -fx-text-fill: #f5f1e3;
+    -fx-font-size: 14px;
+}
+
+.sum-label {
+    -fx-text-fill: #ffd86b;
+    -fx-font-size: 44px;
+    -fx-font-weight: bold;
+}
+
+.sum-caption {
+    -fx-text-fill: #e3d6f5;
+    -fx-font-size: 13px;
+}
+
+.status-label {
+    -fx-text-fill: #f5f1e3;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.player-name {
+    -fx-text-fill: #f5f1e3;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.player-box {
+    -fx-background-color: rgba(0, 0, 0, 0.18);
+    -fx-background-radius: 10;
+    -fx-padding: 10;
+}
+
+.player-box-active {
+    -fx-border-color: #ffd86b;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+}
+
+.player-box-out {
+    -fx-opacity: 0.45;
+}
+
+.card {
+    -fx-min-width: 64;
+    -fx-pref-width: 64;
+    -fx-min-height: 92;
+    -fx-pref-height: 92;
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #888888;
+    -fx-border-radius: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 5, 0, 1, 2);
+}
+
+.card-rank {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.card-suit {
+    -fx-font-size: 24px;
+}
+
+.card-red .label {
+    -fx-text-fill: #c62828;
+}
+
+.card-black .label {
+    -fx-text-fill: #1c1c1c;
+}
+
+.card-back {
+    -fx-background-color: #25408f;
+    -fx-border-color: #f5f1e3;
+    -fx-border-width: 3;
+}
+
+.card-back-mark {
+    -fx-text-fill: #f5f1e3;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.card-clickable:hover {
+    -fx-cursor: hand;
+    -fx-border-color: #ffd86b;
+    -fx-border-width: 3;
+    -fx-translate-y: -8;
+}
+
+.card-disabled {
+    -fx-opacity: 0.45;
+}
+
+.log-list {
+    -fx-background-color: rgba(0, 0, 0, 0.25);
+    -fx-control-inner-background: #1d0b3d;
+    -fx-background-radius: 8;
+}
+
+.log-list .list-cell {
+    -fx-text-fill: #efe6fa;
+    -fx-background-color: transparent;
+    -fx-font-size: 12px;
+}
+
+.log-title {
+    -fx-text-fill: #f5f1e3;
+    -fx-font-weight: bold;
+}
+
+/* Pantalla de juego: fondo de cartas blancas en vez del morado */
+.game-root {
+    -fx-background-color: #000000;
+    -fx-background-image: url("images/cartas-blancas.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+/* Textos en negro (con halo blanco) sobre el fondo de cartas */
+.game-root .player-box {
+    -fx-background-color: rgba(255, 255, 255, 0.6);
+}
+
+.table-area > .label,
+.table-area .info-text,
+.game-root .player-box .player-name,
+.game-root .player-box .info-text,
+.game-root .log-title {
+    -fx-text-fill: black;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.95), 5, 0.8, 0, 0);
+}
