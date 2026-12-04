@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Cincuentazo",
+            "request": "launch",
+            "mainClass": "com.cincuentazo.Launcher",
+            "projectName": "cincuentazo"
+        }
+    ]
+}
