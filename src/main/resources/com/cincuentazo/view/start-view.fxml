@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.cincuentazo.controller.StartController">
+    <VBox alignment="CENTER" spacing="22" maxWidth="460">
+        <Label styleClass="title" text="Cincuentazo"/>
+        <Label styleClass="subtitle" text="Sobrevive sin pasar de 50 en la mesa"/>
+
+        <VBox styleClass="panel" spacing="14">
+            <Label styleClass="panel-title" text="Tu nombre"/>
+            <TextField fx:id="nameField" promptText="Escribe tu nombre" text="Jugador"/>
+
+            <Label styleClass="panel-title" text="Contra cuantas maquinas quieres jugar?">
+                <VBox.margin>
+                    <Insets top="8"/>
+                </VBox.margin>
+            </Label>
+            <HBox spacing="24" alignment="CENTER_LEFT">
+                <fx:define>
+                    <ToggleGroup fx:id="machineGroup"/>
+                </fx:define>
+                <RadioButton fx:id="oneMachine" text="1 maquina" toggleGroup="$machineGroup" selected="true"/>
+                <RadioButton fx:id="twoMachines" text="2 maquinas" toggleGroup="$machineGroup"/>
+                <RadioButton fx:id="threeMachines" text="3 maquinas" toggleGroup="$machineGroup"/>
+            </HBox>
+
+            <Label fx:id="errorLabel" styleClass="error-label"/>
+
+            <Button fx:id="startButton" styleClass="primary-button" text="Iniciar juego"
+                    maxWidth="Infinity" onAction="#onStart"/>
+        </VBox>
+
+        <Label styleClass="subtitle" wrapText="true" textAlignment="CENTER"
+               text="Cada jugador tiene 4 cartas. Al jugar una se toma otra del mazo. Quien no pueda jugar queda eliminado."/>
+    </VBox>
+</StackPane>
